@@ -16,6 +16,7 @@ namespace AreaAndPerimeterOfRectangle
             Console.WriteLine("Введите ширину прямоугольника");
             int width = int.Parse(Console.ReadLine());
 
+            // создание объекта класса Rectangle
             Rectangle rectangle = new Rectangle();
 
             rectangle.Width = width;
