@@ -11,7 +11,6 @@ namespace AreaAndPerimeterOfRectangle
         public double Width;
         public double Heinght;
 
-        //метод для расчета площади
         public double Area()
         {
             return Width * Heinght;
